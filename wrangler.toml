@@ -1,0 +1,19 @@
+name = "let-there-be-darkness"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fileverse-db"
+database_id = "25d88cfd-927e-49e6-8224-b0528110461e"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["*/1 * * * *"]
+
+[vars]
+NODE_ENV = "production"
+
+[observability]
+enabled = true
